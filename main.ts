@@ -1,4 +1,4 @@
-// make.fun · make-the-ai-judge-feel-thankful-20261127-1600
+// make.fun · make-the-ai-judge-feel-thankful-20261127-1600 · entry: entry.txt
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
